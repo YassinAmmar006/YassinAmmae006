@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+char a;
+cout<<"Enter the grade\n";
+cin>>a;
+switch(a)
+{
+case 'A':
+cout<<"Excellent";
+break;
+case 'B':
+cout<<"Good job";
+break;
+case 'C':
+cout<< "Work hard";
+break;
+case 'D':
+cout<<"Seems well";
+break;
+case 'F':
+cout<<"You failed";
+break;
+cout<<"Invalid word";
+}
+return 0;
+}
